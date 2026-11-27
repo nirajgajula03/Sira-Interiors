@@ -16,17 +16,17 @@ export default function PageHero({
   backgroundImage = '/images/about-studio.jpg',
 }: PageHeroProps) {
   return (
-    <section className="relative flex min-h-[40vh] md:min-h-[44vh] items-end overflow-hidden bg-[#222222] pt-28 pb-14 md:pb-16">
+    <section className="relative flex min-h-[380px] md:min-h-[420px] items-end overflow-hidden bg-[#222222] pt-32 pb-14 md:pt-36 md:pb-16">
       <img
         src={backgroundImage}
         alt={title}
         className="absolute inset-0 h-full w-full object-cover object-center opacity-50"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/90 via-[#222222]/60 to-[#222222]/50" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/90 via-[#222222]/60 to-[#222222]/65" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-10">
         <div className="animate-fade-up flex flex-col gap-3">
-          <div className="font-nav flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.22em] text-[#D8C8B5]">
+          <div className="font-nav flex flex-wrap items-center gap-2 text-[11px] font-medium uppercase tracking-[0.22em] text-[#D8C8B5]">
             <Link to="/" className="transition-colors hover:text-white">
               Home
             </Link>

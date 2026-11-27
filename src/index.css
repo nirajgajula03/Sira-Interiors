@@ -13,8 +13,9 @@
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
+  html,
+  body {
+    overflow-x: clip;
     font-family: "Poppins", system-ui, -apple-system, sans-serif;
     background-color: #F7F5F0;
     color: #222222;

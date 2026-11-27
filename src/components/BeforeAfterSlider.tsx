@@ -102,13 +102,13 @@ export default function BeforeAfterSlider({
       </div>
 
       {/* Labels */}
-      <div className="pointer-events-none absolute top-4 left-4 z-10 bg-[#222222]/80 px-3 py-1.5 backdrop-blur-sm">
-        <span className="font-nav text-[10px] font-medium uppercase tracking-[0.2em] text-white">
+      <div className="pointer-events-none absolute top-3 left-3 z-10 max-w-[44%] bg-[#222222]/80 px-2.5 py-1 backdrop-blur-sm sm:top-4 sm:left-4 sm:px-3 sm:py-1.5">
+        <span className="font-nav block truncate text-[9px] font-medium uppercase tracking-[0.16em] text-white sm:text-[10px] sm:tracking-[0.2em]">
           {beforeLabel}
         </span>
       </div>
-      <div className="pointer-events-none absolute top-4 right-4 z-10 bg-[#F7F5F0]/90 px-3 py-1.5 backdrop-blur-sm">
-        <span className="font-nav text-[10px] font-semibold uppercase tracking-[0.2em] text-[#222222]">
+      <div className="pointer-events-none absolute top-3 right-3 z-10 max-w-[44%] bg-[#F7F5F0]/90 px-2.5 py-1 backdrop-blur-sm sm:top-4 sm:right-4 sm:px-3 sm:py-1.5">
+        <span className="font-nav block truncate text-[9px] font-semibold uppercase tracking-[0.16em] text-[#222222] sm:text-[10px] sm:tracking-[0.2em]">
           {afterLabel}
         </span>
       </div>

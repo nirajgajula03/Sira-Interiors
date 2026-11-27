@@ -2,20 +2,22 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 export default function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
-    if (hash) {
+    if (hash && pathname !== '/about') {
       const target = document.getElementById(hash.replace('#', ''));
       if (target) {
         setTimeout(() => {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 80);
+          target.scrollIntoView({ behavior: 'auto', block: 'start' });
+        }, 60);
         return;
       }
     }
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-  }, [pathname, hash]);
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, [pathname, hash, key]);
 
   return null;
 }

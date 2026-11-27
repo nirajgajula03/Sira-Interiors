@@ -15,16 +15,16 @@ export default function HomePage() {
   return (
     <div>
       {/* 1. HERO SECTION */}
-      <section className="relative flex h-[74vh] min-h-[560px] max-h-[820px] items-center overflow-hidden bg-[#222222]">
+      <section className="relative flex min-h-[580px] items-center overflow-hidden bg-[#222222] pt-28 pb-16 sm:pt-32 sm:pb-20 lg:h-[74vh] lg:max-h-[820px] lg:py-0">
         <img
           src="/images/hero-living.jpg"
           alt="Luxury contemporary living room designed by SIRA Interiors"
           className="animate-hero-ambient absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#222222]/80 via-[#222222]/45 to-[#222222]/30" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/60 via-transparent to-[#222222]/35" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#222222]/85 via-[#222222]/50 to-[#222222]/30" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/65 via-transparent to-[#222222]/50" />
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pt-16 lg:px-10">
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-10 lg:pt-12">
           <div className="max-w-2xl">
             <p className="font-nav animate-fade-up text-[11px] font-medium uppercase tracking-[0.28em] text-[#D8C8B5]">
               SIRA Interiors · Design &amp; Space Planning
@@ -59,22 +59,22 @@ export default function HomePage() {
       </section>
 
       {/* 2. ABOUT PREVIEW */}
-      <section className="bg-[#F7F5F0] py-20 lg:py-28">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
+      <section className="bg-[#F7F5F0] py-16 sm:py-20 lg:py-28">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
           <div className="lg:col-span-6">
-            <div className="relative">
-              <div className="overflow-hidden bg-[#D8C8B5]/30">
+            <div className="flex flex-col gap-5">
+              <div className="overflow-hidden border border-[#D8C8B5]/60 bg-white p-2.5 shadow-sm">
                 <img
                   src="/images/about-studio.jpg"
                   alt="Warm contemporary dining and living interior by SIRA Interiors"
                   className="aspect-[4/3] w-full object-cover transition-transform duration-700 hover:scale-[1.02]"
                 />
               </div>
-              <div className="hidden border border-[#D8C8B5] bg-white p-6 shadow-sm sm:block lg:absolute lg:-right-6 lg:-bottom-6 lg:max-w-xs">
+              <div className="border border-[#D8C8B5]/80 bg-white px-6 py-5 shadow-sm">
                 <p className="font-nav text-[10px] font-semibold uppercase tracking-[0.22em] text-[#B69A70]">
                   Design Philosophy
                 </p>
-                <p className="mt-2 text-xs font-light leading-relaxed text-[#222222]/80">
+                <p className="mt-1.5 text-xs font-light leading-relaxed text-[#222222]/80 sm:text-sm">
                   Proportion, natural light, honest materials, and serene functionality compose the
                   quiet foundation of every SIRA interior.
                 </p>
@@ -82,7 +82,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="lg:col-span-6 lg:pl-4">
+          <div className="lg:col-span-6">
             <p className="font-nav text-[11px] font-semibold uppercase tracking-[0.25em] text-[#B69A70]">
               About SIRA Interiors
             </p>
@@ -216,16 +216,16 @@ export default function HomePage() {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="aspect-[16/11] w-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-80"
+                  className="aspect-[4/3] sm:aspect-[16/11] w-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-80"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/90 via-[#222222]/25 to-transparent" />
-                <div className="absolute right-0 bottom-0 left-0 p-7 sm:p-8">
-                  <div className="flex items-center justify-between gap-4">
-                    <div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#222222]/92 via-[#222222]/30 to-transparent" />
+                <div className="absolute right-0 bottom-0 left-0 p-5 sm:p-8">
+                  <div className="flex items-end justify-between gap-4">
+                    <div className="min-w-0">
                       <p className="font-nav text-[10px] font-semibold uppercase tracking-[0.24em] text-[#D8C8B5]">
                         0{idx + 1} · {project.category}
                       </p>
-                      <h3 className="font-serif mt-1.5 text-2xl font-medium text-white">
+                      <h3 className="font-serif mt-1.5 text-xl font-medium text-white sm:text-2xl">
                         {project.title}
                       </h3>
                       <p className="mt-1 text-xs font-light text-[#F7F5F0]/80">{project.scope}</p>
